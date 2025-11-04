@@ -51,7 +51,7 @@ namespace Assignment_11._2._1
                     sellIndex = i; // Set sell index
                 }
             }
-            
+
             // Print results
             string arrayStr = "[" + string.Join(", ", prices) + "]";
             if (maxProfit > 0)
@@ -60,7 +60,7 @@ namespace Assignment_11._2._1
             }
             else
             {
-                Console.WriteLine($"Max Profit for {arrayStr}: No profit possible, return {maxProfit}");
+                Console.WriteLine($"Max Profit for {arrayStr}: No profit possible");
             }
 
             return maxProfit;
